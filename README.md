@@ -1,4 +1,4 @@
-# SecAda-FedHAR & EcoSense
+# Human Activity Recognition System
 
 **Resource-Adaptive, Dropout-Resilient Secure Federated Human Activity Recognition for Thermal-Aware Home Energy Management Systems (HEMS)**
 
@@ -64,8 +64,8 @@ flowchart LR
 
 ### 2. 7-Day Physics-Based 2R2C HEMS & ISO 7730 Comfort Evaluation
 
-| Scenario | Controller | Daily HVAC (kWh/d) | Energy Saved | Mean `|PMV|` | Steady-State Cat-B Comfort |
-|---|---|---:|---:|---:|---:|
+| Scenario | Controller | Daily HVAC (kWh/d) | Energy Saved | Mean `\|PMV\|` | Steady-State Cat-B Comfort |
+| :--- | :--- | ---: | ---: | ---: | ---: |
 | **Summer Cooling** | Static Schedule (`22.5 °C`) | `11.54` | `0.00%` | `0.631` | `46.8%` (`41.7%` all-day) |
 | **Summer Cooling** | **SecAda-FedHAR (Ours)** | **`9.57`** | **`17.10%`** | **`0.361`** | **`88.9%`** (`79.3%` all-day) |
 | **Winter Heating** | Static Schedule (`21.5 °C`) | `16.52` | `0.00%` | `0.422` | `86.4%` |
