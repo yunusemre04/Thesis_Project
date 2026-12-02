@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secada-fedhar"
+version = "2.0.0"
+description = "SecAda-FedHAR: Resource-Adaptive, Dropout-Resilient Secure Federated HAR for Thermal-Aware HEMS"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

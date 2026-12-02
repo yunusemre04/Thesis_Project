@@ -1,0 +1,17 @@
+{
+  "device_model": "samsung SM-M346B2",
+  "android_sdk": 36,
+  "model_file_kb": 144.8984375,
+  "edge_20x_benchmark": {
+    "maxPureInferMs": 5.07377,
+    "meanNormMs": 0.15220575000000003,
+    "meanPssMemoryMb": 118.05341796875,
+    "meanPureInferMs": 3.711951950000001,
+    "minPureInferMs": 3.273577,
+    "modelFileKb": 144.8984375,
+    "runs": 20,
+    "stdNormMs": 0.011735780216393796,
+    "stdPureInferMs": 0.4818479834234522
+  },
+  "recent_runs_count": 1
+}
